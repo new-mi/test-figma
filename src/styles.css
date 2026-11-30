@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  background: #f6f5ef;
+  color: #232c2a;
+}
+
+main { max-width: 52rem; margin: 0 auto; padding: 2rem clamp(1rem, 5vw, 3rem); }
+header { border-bottom: 1px solid #b9c4bd; padding-bottom: 1rem; font-weight: 650; }
+h1 { margin: 3rem 0 1.5rem; font-size: clamp(2rem, 6vw, 3.75rem); line-height: 1.08; }
+ul { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+li { padding: 1.5rem; border: 1px solid #c6d2ca; border-radius: .5rem; background: #fff; }
+button { cursor: pointer; text-decoration: underline; color: #155e47; }
